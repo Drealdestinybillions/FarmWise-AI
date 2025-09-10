@@ -1,0 +1,122 @@
+/* Special About Page Navbar */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    background: transparent;
+    transition: background 0.3s ease, padding 0.3s ease;
+}
+
+.navbar.scrolled {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 10px 50px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.navbar .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+    transition: color 0.3s ease;
+}
+
+.navbar.scrolled .logo {
+    color: #2e7d32; /* FarmWise green */
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navbar.scrolled ul li a {
+    color: #333;
+}
+
+.navbar ul li a.active {
+    border-bottom: 2px solid #ffd54f; /* warm highlight */
+    padding-bottom: 3px;
+}
+
+@media screen and (max-width: 768px) {
+    .navbar {
+        padding: 10px 20px;
+    }
+
+    .navbar ul {
+        gap: 15px;
+    }
+
+    .navbar .logo {
+        font-size: 1.2rem;
+    }
+}
+
+
+.about-hero {
+    position: relative;
+    height: 50vh;
+    background: url("plantation-agriculture.webp") no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.about-hero .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+}
+
+.about-hero-text {
+    position: relative;
+    z-index: 1;
+}
+
+.about-content {
+    padding: 50px 20px;
+    background: #f9f9f9;
+}
+
+.about-content .container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.about-content h2 {
+    margin-top: 30px;
+    color: #2e7d32;
+}
+
+.about-content p, .about-content li {
+    line-height: 1.6;
+    font-size: 1.1rem;
+}
+
+.about-content ul {
+    list-style: none;
+    padding: 0;
+}
+
+.about-content li {
+    margin: 10px 0;
+}

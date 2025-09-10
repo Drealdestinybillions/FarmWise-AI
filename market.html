@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FarmWise Market + Transport</title>
+    <link rel="stylesheet" href="market.css">
+</head>
+<body>
+    <!-- HERO SECTION -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>FarmWise Market & Transport</h1>
+    <p>Connect directly with farmers, buy fresh produce, and arrange transportation to your location — all in one place.</p>
+    <a href="index.html" class="btn-home">← Go Back Home</a>
+  </div>
+</section>
+
+    <header>
+        <h1>FarmWise Market + Transport</h1>
+        <marquee behavior="" direction="left"><p>Buy, Sell & Transport Farm Products Easily. Make your farming experience remarkable with FarmWise AI.</p></marquee>
+    </header>
+
+    <section class="search-section">
+        <input type="text" id="searchBar" placeholder="Search products or transport...">
+    </section>
+
+    <main>
+        <!-- Marketplace Section -->
+        <section class="market-section">
+            <h2>Marketplace</h2>
+            <div id="productList" class="card-container">
+                <!-- Example Product -->
+                <div class="card">
+                    <img src="fresh tomatoes.webp" alt="Fresh Tomatoes">
+                    <div class="card-content">
+                        <h3>Fresh Tomatoes</h3>
+                        <p>Price: ₦5,000 per basket</p>
+                        <p>Location: Kano</p>
+                        <button onclick="contactSeller('Fresh Tomatoes')">Contact Seller</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="dry maize.jpeg" alt="Dry Maize">
+                    <div class="card-content">
+                        <h3>Dry Maize</h3>
+                        <p>Price: ₦18,000 per bag</p>
+                        <p>Location: Kaduna</p>
+                        <button onclick="contactSeller('Dry Maize')">Contact Seller</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Transport Section -->
+        <section class="transport-section">
+            <h2>Transport Services</h2>
+            <div id="transportList" class="card-container">
+                <div class="card">
+                    <img src="10-Ton Truck.avif" alt="Truck">
+                    <div class="card-content">
+                        <h3>10-Ton Truck</h3>
+                        <p>Available: Nationwide</p>
+                        <p>Estimated Price: ₦500/km</p>
+                        <button onclick="bookTransport('10-Ton Truck')">Book Now</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="Motorbike Delivery.jpg" alt="Bike Delivery">
+                    <div class="card-content">
+                        <h3>Motorbike Delivery</h3>
+                        <p>Available: Local deliveries</p>
+                        <p>Estimated Price: ₦150/km</p>
+                        <button onclick="bookTransport('Motorbike Delivery')">Book Now</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>💡 Prototype Version — Features like payments, booking & messaging will be in the real app.</p>
+    </footer>
+
+    <script src="market.js"></script>
+</body>
+</html>
+

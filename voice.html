@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FarmWise AI - Voice Assistant</title>
+  <link rel="stylesheet" href="voice.css">
+</head>
+<body>
+  <header class="hero">
+    <h1>🎙 Voice Assistant</h1>
+    <p>Speak to AI in your language and get instant answers.</p>
+    <a href="index.html" class="back-home">⬅ Go Back Home</a>
+  </header>
+
+  <main class="voice-container">
+    <div class="display-box">
+      <h3>You said:</h3>
+      <p id="userText">🎤 Waiting for input...</p>
+    </div>
+
+    <div class="display-box bot">
+      <h3>FarmBot says:</h3>
+      <p id="botReply">🤖 Ready to assist...</p>
+    </div>
+
+    <div class="controls">
+      <button id="startBtn">🎤 Start Listening</button>
+      <button id="stopBtn" disabled>⏹ Stop</button>
+    </div>
+  </main>
+
+  <script src="voice.js"></script>
+</body>
+</html>

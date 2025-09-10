@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crop Doctor - FarmWise AI</title>
+  <link rel="stylesheet" href="crop-doctor.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">🌱 FarmWise AI</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="plans.html">Plans</a></li>
+      <li><a href="tips.html">Tips</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-text">
+      <h1>Crop Doctor</h1>
+      <p>Upload a crop photo and let AI diagnose its health.</p>
+    </div>
+  </header>
+
+  <!-- Upload Section -->
+  <section class="diagnosis-section">
+    <input type="file" id="image-upload" accept="image/*">
+    <br>
+    <img id="preview" alt="Your crop will appear here">
+    <br>
+    <button id="diagnose-btn">Diagnose</button>
+    <p id="result-text"></p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 FarmWise AI. All rights reserved.</p>
+  </footer>
+
+  <script src="crop-doctor.js"></script>
+</body>
+</html>

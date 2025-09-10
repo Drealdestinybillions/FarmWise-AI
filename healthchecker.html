@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FarmWise AI - Health Checker</title>
+  <link rel="stylesheet" href="healthchecker.css">
+</head>
+<body>
+  <header>
+    <h1>🩺 Health Checker</h1>
+    <a href="index.html" class="back-home">← Back to Home</a>
+  </header>
+
+  <section class="checker-container">
+    <h2>Check Your Symptoms</h2>
+    <p>Type your symptoms and get instant health advice.</p>
+
+    <textarea id="symptomInput" placeholder="e.g. fever, cough, weakness"></textarea>
+    <button id="checkBtn">Check</button>
+
+    <div id="result" class="hidden">
+      <h3>Possible Causes</h3>
+      <p id="diagnosis"></p>
+      <h4>Health Tips</h4>
+      <p id="tips"></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>⚠ This is a simulation for prototype purposes only. Consult a doctor for real medical advice.</p>
+  </footer>
+
+  <script src="healthchecker.js"></script>
+</body>
+</html>

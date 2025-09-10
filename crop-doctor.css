@@ -1,0 +1,78 @@
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #2e7d32;
+  padding: 10px 20px;
+  color: white;
+}
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 15px;
+}
+.navbar a {
+  color: white;
+  text-decoration: none;
+}
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+/* Hero */
+.hero {
+  background: url('plantation-agriculture.webp') no-repeat center center/cover;
+  height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+.hero-text h1 {
+  font-size: 2.5em;
+}
+.hero-text p {
+  font-size: 1.2em;
+}
+
+/* Upload Section */
+.diagnosis-section {
+  text-align: center;
+  margin-top: 20px;
+}
+#image-upload {
+  margin: 15px 0;
+}
+#preview {
+  width: 250px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: 2px solid #ddd;
+  display: none;
+}
+
+/* Diagnose Button */
+#diagnose-btn {
+  background: #2e7d32;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+#diagnose-btn:hover {
+  background: #1b5e20;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #1b5e20;
+  color: white;
+  margin-top: 30px;
+}

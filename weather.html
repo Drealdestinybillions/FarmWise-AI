@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Weather & Planting Calendar — FarmWise AI</title>
+  <link rel="stylesheet" href="weather.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">🌾 FarmWise AI</div>
+    <ul class="nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="crop-doctor.html">Crop Doctor</a></li>
+      <li><a href="farmchatbot.html">FarmBot</a></li>
+      <li><a href="market.html">Market</a></li>
+      <li><a class="active" href="weather.html">Weather</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <h1>Weather & Planting Calendar</h1>
+      <p>Plan your farming with weekly forecasts and AI-like planting advice for maize & tomatoes.</p>
+      <a class="btn" href="index.html">← Back to Home</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <div class="control-item">
+        <label for="location">Location (city or area)</label>
+        <input id="location" placeholder="e.g. Jos, Nigeria" />
+      </div>
+
+      <div class="control-item">
+        <label for="crop">Choose crop</label>
+        <select id="crop">
+          <option value="maize">Maize</option>
+          <option value="tomato">Tomato</option>
+        </select>
+      </div>
+
+      <div class="control-item">
+        <label for="soil">Soil type (optional)</label>
+        <select id="soil">
+          <option value="loam">Loamy</option>
+          <option value="sandy">Sandy</option>
+          <option value="clay">Clay</option>
+        </select>
+      </div>
+
+      <div class="control-item actions">
+        <button id="getForecast" class="btn primary">Get 7-Day Forecast</button>
+        <button id="useGPS" class="btn">Use My Location</button>
+      </div>
+    </section>
+
+    <section class="forecast-area">
+      <div id="forecastSummary" class="forecast-summary hidden"></div>
+
+      <div id="forecastList" class="forecast-list" aria-live="polite"></div>
+
+      <div id="plantingCalendar" class="planting-calendar hidden">
+        <h3>Planting Recommendation</h3>
+        <div id="calendarRow" class="calendar-row"></div>
+        <div id="calendarLegend" class="calendar-legend"></div>
+      </div>
+    </section>
+
+    <section class="advice-area hidden" id="adviceArea">
+      <h3>Advice & Next Steps</h3>
+      <div id="adviceText"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Prototype — weather data simulated. Integrate a real API (OpenWeatherMap, WeatherAPI) later.</p>
+  </footer>
+
+  <script src="weather.js"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+:root{
+  --green:#2e7d32;
+  --accent:#4caf50;
+  --muted:#f6f9f6;
+  --card:#ffffff;
+  --good:#d4f8d4;
+  --ok:#fff7cc;
+  --bad:#ffd6d6;
+  --text:#213f2b;
+  --glass: rgba(255,255,255,0.7);
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg,#f2fbf2,#eaf7ea);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+}
+
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:12px 18px;
+  background:var(--green);
+  color:white;
+  box-shadow:0 3px 10px rgba(0,0,0,0.08);
+}
+.navbar .logo{font-weight:700}
+.nav{list-style:none;display:flex;gap:12px;margin:0;padding:0}
+.nav a{color:white;text-decoration:none;padding:6px 10px;border-radius:6px}
+.nav a.active, .nav a:hover{background:rgba(255,255,255,0.08)}
+
+.hero{
+  padding:36px 18px;
+  text-align:center;
+  color:white;
+  background:linear-gradient(90deg,var(--green),#3aa34a);
+}
+.hero .btn{display:inline-block;margin-top:12px;background:white;color:var(--green);padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:600}
+.hero p{opacity:0.95;margin-top:8px}
+
+.container{
+  max-width:1100px;
+  margin:20px auto;
+  padding:18px;
+}
+
+/* Controls */
+.controls{
+  display:flex;
+  gap:14px;
+  flex-wrap:wrap;
+  align-items:end;
+  margin-bottom:18px;
+}
+.control-item{flex:1;min-width:180px;display:flex;flex-direction:column;gap:6px}
+.control-item label{font-size:13px;color:#2b4f32}
+.control-item input, .control-item select{
+  padding:10px 12px;border-radius:8px;border:1px solid #dfeee0;background:var(--card)
+}
+.actions{display:flex;gap:10px;align-items:center}
+.btn{padding:10px 14px;border-radius:8px;border:none;cursor:pointer;background:#fff;color:var(--green);font-weight:700}
+.btn.primary{background:var(--accent);color:white;box-shadow:0 6px 18px rgba(46,125,50,0.12)}
+
+/* Forecast area */
+.forecast-area{display:flex;flex-direction:column;gap:14px}
+.forecast-summary{background:var(--card);padding:12px;border-radius:10px;box-shadow:0 6px 18px rgba(20,60,20,0.03)}
+.forecast-list{display:flex;gap:12px;overflow:auto;padding-bottom:8px}
+.forecast-day{
+  background:var(--card);
+  width:130px;
+  min-width:120px;
+  padding:12px;border-radius:10px;text-align:center;box-shadow:0 6px 18px rgba(20,60,20,0.03)
+}
+.day-name{font-weight:700;margin-bottom:6px}
+.temp{font-size:18px;font-weight:700}
+.icon{font-size:28px;margin:8px 0}
+
+/* Planting calendar */
+.planting-calendar{background:linear-gradient(180deg,#fff,#fbfff8);padding:12px;border-radius:10px;box-shadow:0 6px 20px rgba(20,60,20,0.04)}
+.calendar-row{display:flex;gap:10px;flex-wrap:wrap}
+.calendar-cell{
+  flex:1;min-width:120px;padding:12px;border-radius:8px;text-align:center;border:1px solid #eef6ee
+}
+.legend-item{display:inline-flex;align-items:center;gap:8px;margin-right:12px}
+.legend-swatch{width:14px;height:14px;border-radius:4px;display:inline-block;border:1px solid rgba(0,0,0,0.05)}
+.calendar-legend{margin-top:10px}
+
+/* Advice area */
+.advice-area{background:var(--card);padding:12px;border-radius:10px;box-shadow:0 6px 18px rgba(20,60,20,0.03)}
+
+/* Hidden helper */
+.hidden{display:none}
+
+/* Footer */
+.footer{text-align:center;padding:12px;color:#556b56;margin-top:18px}
+
+/* responsiveness */
+@media (max-width:900px){
+  .forecast-day{width:110px}
+  .calendar-cell{min-width:100px}
+}
+@media (max-width:600px){
+  .controls{flex-direction:column}
+  .forecast-list{gap:8px}
+  .forecast-day{width:110px;min-width:100px}
+}

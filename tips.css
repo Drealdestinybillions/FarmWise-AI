@@ -1,0 +1,119 @@
+/* Special Navbar Style for Tips Page */
+.navbar {
+    background: linear-gradient(90deg, #f9a825, #fdd835); /* Warm yellow gradient */
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+}
+
+.navbar .logo {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #2e7d32; /* Farm green for contrast */
+}
+
+.navbar ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.navbar ul li a {
+    color: #2e7d32;
+    font-weight: 500;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.navbar ul li a:hover,
+.navbar ul li a.active {
+    background: rgba(46, 125, 50, 0.1);
+    color: #1b5e20;
+}
+
+
+/* Import special navbar style for Tips */
+@import url('global.css');
+
+/* Page Header */
+.tips-header {
+    text-align: center;
+    padding: 50px 20px;
+    background: #f9fbe7;
+}
+
+.tips-header h1 {
+    font-size: 2.5rem;
+    color: #2e7d32;
+}
+
+.tips-header p {
+    font-size: 1.1rem;
+    color: #555;
+}
+
+/* Tips Grid */
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 40px 20px;
+}
+
+.tip-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.08);
+    text-align: center;
+    padding-bottom: 20px;
+    transition: transform 0.3s ease;
+}
+
+.tip-card:hover {
+    transform: translateY(-5px);
+}
+
+.tip-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.tip-card h3 {
+    color: #2e7d32;
+    margin: 15px 0 10px;
+}
+
+.tip-card p {
+    color: #666;
+    padding: 0 15px;
+    font-size: 0.95rem;
+}
+
+.tip-card button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background: #f9a825;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.tip-card button:hover {
+    background: #f57f17;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background: #2e7d32;
+    color: white;
+    padding: 15px;
+}
